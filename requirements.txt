@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+pika
+psycopg2-binary
+streamlit
+altair
+faker
